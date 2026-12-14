@@ -20,7 +20,7 @@ Azure Portal · Microsoft Entra ID · Azure RBAC · Azure CLI · Node.js · VS C
 ## Repository layout
 
 ```
-scripts/        JavaScript security auditor (audit-rbac.js)
+scripts/        Environment setup (setup-environment.sh) and RBAC auditor (audit-rbac.js)
 reports/        Generated audit reports
 docs/           Architecture and findings
 screenshots/    Evidence from the Azure Portal
@@ -29,10 +29,14 @@ screenshots/    Evidence from the Azure Portal
 ## Progress
 
 - [x] Phase 1 – Repository and project structure
-- [ ] Phases 2–8 – In progress
+- [x] Phase 2 – Azure environment (resource group, Azure CLI, scope) – [docs](docs/phase-02-environment.md)
+- [ ] Phases 3–8 – In progress
 
 ## Usage
 
 ```bash
+az login
+./scripts/setup-environment.sh   # creates rg-identity-security-lab, writes .env.lab
+source .env.lab
 npm run audit
 ```
