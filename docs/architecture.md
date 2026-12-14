@@ -22,4 +22,15 @@ JavaScript Auditor        Collect role assignments · Identify risks · Generate
 | Developers        | Developer        | Access application resources              |
 | Security Analysts | Security Analyst | Read security configurations and reports  |
 
+## Identities (Phase 3)
+
+| Department        | Entra security group             | Test user       |
+|-------------------|----------------------------------|-----------------|
+| IT Administrators | `CloudSecure-Resource-Admins`    | `lab-admin`     |
+| Developers        | `CloudSecure-Developers`         | `lab-developer` |
+| Security Analysts | `CloudSecure-Security-Readers`   | `lab-analyst`   |
+
+All groups are security groups with assigned membership. Azure roles are granted
+to groups, never directly to users, and scoped to `rg-identity-security-lab`.
+
 _Detailed design is added as each phase is completed._

@@ -4,3 +4,4 @@ node_modules/
 reports/*
 !reports/.gitkeep
 .env.lab
+.lab-credentials.txt
