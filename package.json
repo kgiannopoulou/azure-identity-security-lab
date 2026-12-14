@@ -1,0 +1,27 @@
+{
+  "name": "azure-identity-security-lab",
+  "version": "1.0.0",
+  "description": "Hands-on Azure identity security lab covering Microsoft Entra ID, RBAC, MFA and JavaScript security auditing.",
+  "main": "scripts/audit-rbac.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "audit": "node scripts/audit-rbac.js"
+  },
+  "keywords": [
+    "azure",
+    "entra-id",
+    "rbac",
+    "mfa",
+    "conditional-access",
+    "security",
+    "audit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  }
+}
