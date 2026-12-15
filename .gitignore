@@ -3,5 +3,6 @@ node_modules/
 *.log
 reports/*
 !reports/.gitkeep
+!reports/*.redacted.json
 .env.lab
 .lab-credentials.txt

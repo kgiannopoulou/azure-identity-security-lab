@@ -33,4 +33,15 @@ JavaScript Auditor        Collect role assignments · Identify risks · Generate
 All groups are security groups with assigned membership. Azure roles are granted
 to groups, never directly to users, and scoped to `rg-identity-security-lab`.
 
+## Role assignments (Phase 4)
+
+| Group                          | Azure role  | Scope                      |
+|--------------------------------|-------------|----------------------------|
+| `CloudSecure-Resource-Admins`  | Contributor | `rg-identity-security-lab` |
+| `CloudSecure-Developers`       | Reader      | `rg-identity-security-lab` |
+| `CloudSecure-Security-Readers` | Reader      | `rg-identity-security-lab` |
+
+Nobody in the lab groups is Owner, so none of them can grant access to others.
+See [phase-04-rbac.md](phase-04-rbac.md).
+
 _Detailed design is added as each phase is completed._
