@@ -7,7 +7,8 @@
     "doc": "docs"
   },
   "scripts": {
-    "audit": "node scripts/audit-rbac.js"
+    "audit:rbac": "node scripts/audit-rbac.js",
+    "test": "node --test"
   },
   "keywords": [
     "azure",
