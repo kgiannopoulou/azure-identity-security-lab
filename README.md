@@ -21,8 +21,8 @@ Azure Portal · Microsoft Entra ID · Azure RBAC · Azure CLI · Node.js · VS C
 
 ```
 scripts/        Environment setup (setup-environment.sh), Entra identities
-                (create-identities.sh), role assignments (assign-roles.sh)
-                and RBAC auditor (audit-rbac.js)
+                (create-identities.sh), role assignments (assign-roles.sh),
+                MFA policy (configure-mfa.ps1) and RBAC auditor (audit-rbac.js)
 reports/        Generated audit reports
 docs/           Architecture and findings
 screenshots/    Evidence from the Azure Portal
@@ -34,7 +34,8 @@ screenshots/    Evidence from the Azure Portal
 - [x] Phase 2 – Azure environment (resource group, Azure CLI, scope) – [docs](docs/phase-02-environment.md)
 - [x] Phase 3 – Entra ID users and security groups – [docs](docs/phase-03-identities.md)
 - [x] Phase 4 – Azure RBAC role assignments – [docs](docs/phase-04-rbac.md)
-- [ ] Phases 5–8 – In progress
+- [x] Phase 5 – MFA and Conditional Access – [docs](docs/phase-05-mfa-conditional-access.md), [test plan](docs/mfa-testing.md)
+- [ ] Phases 6–8 – In progress
 
 Each phase provides the script and the documentation. Evidence (screenshots and
 exports) is added after the phase has been run in the lab tenant.
@@ -48,4 +49,10 @@ source .env.lab
 ./scripts/create-identities.sh   # groups, test users, memberships
 ./scripts/assign-roles.sh        # least-privilege roles, verification, export
 npm run audit
+```
+
+MFA status (PowerShell, needs the `Microsoft.Graph.Authentication` module):
+
+```powershell
+./scripts/configure-mfa.ps1      # Security Defaults, licence level, policy state
 ```

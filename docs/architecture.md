@@ -44,4 +44,13 @@ to groups, never directly to users, and scoped to `rg-identity-security-lab`.
 Nobody in the lab groups is Owner, so none of them can grant access to others.
 See [phase-04-rbac.md](phase-04-rbac.md).
 
+## Identity protection (Phase 5)
+
+| Licence  | Control                                                                  |
+|----------|--------------------------------------------------------------------------|
+| Free     | Security Defaults enabled for the whole tenant                           |
+| P1 or P2 | `CA-Require-MFA-Lab`: lab groups only, report-only first, emergency account excluded |
+
+See [phase-05-mfa-conditional-access.md](phase-05-mfa-conditional-access.md).
+
 _Detailed design is added as each phase is completed._
